@@ -15,7 +15,7 @@ const Projects = () => {
       title: "E-Commerce Platform",
       description:
         "A full-stack shopping platform with authentication, product browsing, cart management, and order functionality.",
-      link: "https://github.com/BharatAkhil0547/KickHub",
+      link: "https://kickhub-store.vercel.app/",
     },
     {
       image: image2,
